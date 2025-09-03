@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>Облік витрат</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <h1>Облік витрат</h1>
+
+  <form id="addForm">
+    <input type="text" name="category" placeholder="Категорія" required />
+    <input type="number" name="amount" placeholder="Сума" step="0.01" required />
+    <button type="submit">Додати</button>
+  </form>
+
+  <table id="expensesTable" border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Категорія</th>
+        <th>Сума</th>
+        <th>Дія</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
